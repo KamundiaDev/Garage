@@ -108,7 +108,7 @@
                 @foreach($products as $product)
                 <div class="border rounded-xl p-4 hover:shadow-lg transition">
                     @if($product->mainImage())
-                    <img src="{{ asset('storage/'.$product->mainImage()->image_path) }}" class="w-36 h-36 object-cover rounded">
+                    <img src="{{ asset('storage/'.$product->mainImage()->image_path) }}" class="w-48 h-48 object-cover rounded">
                     @else
                     <span>No image</span>
                     @endif
